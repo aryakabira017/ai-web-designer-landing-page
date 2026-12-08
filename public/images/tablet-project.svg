@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" fill="none">
+  <rect width="1100" height="760" fill="#F8F8F6"/><rect width="1100" height="70" fill="#fff"/><circle cx="40" cy="35" r="11" fill="#0866ED"/><rect x="65" y="29" width="105" height="10" rx="5" fill="#111"/>
+  <rect x="780" y="28" width="65" height="9" rx="4" fill="#D1D1D1"/><rect x="870" y="28" width="65" height="9" rx="4" fill="#D1D1D1"/><rect x="960" y="20" width="100" height="28" rx="2" fill="#0866ED"/>
+  <rect x="60" y="130" width="980" height="555" fill="#ECECE9"/><circle cx="790" cy="330" r="170" fill="#0866ED"/>
+  <text x="110" y="220" font-family="Arial,sans-serif" font-size="13" letter-spacing="4" fill="#666">DESIGN / BUILD / GROW</text>
+  <text x="110" y="335" font-family="Arial,sans-serif" font-size="86" font-weight="700" letter-spacing="-6" fill="#111">Your next</text><text x="110" y="426" font-family="Georgia,serif" font-size="91" font-style="italic" fill="#0866ED">chapter.</text>
+  <rect x="110" y="470" width="330" height="9" rx="4" fill="#C7C7C4"/><rect x="110" y="493" width="260" height="9" rx="4" fill="#C7C7C4"/><rect x="110" y="540" width="145" height="42" fill="#111"/>
+  <rect x="665" y="440" width="250" height="175" fill="#fff"/><rect x="686" y="460" width="96" height="135" fill="#C4C5C1"/><rect x="795" y="460" width="100" height="61" fill="#242424"/><rect x="795" y="531" width="100" height="64" fill="#B7B8B4"/>
+</svg>
